@@ -1,0 +1,2 @@
+for number in range(8,90,3):
+    print(number,end=',')
